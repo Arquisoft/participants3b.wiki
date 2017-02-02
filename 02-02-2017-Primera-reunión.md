@@ -1,8 +1,8 @@
 # Participantes:
 
-Elena Puga Pascual
-Miguel Valledor Fernandez
-Iván Pérez Santiago
+* Elena Puga Pascual
+* Miguel Valledor Fernandez
+* Iván Pérez Santiago
 
 # Resultados: 
 
