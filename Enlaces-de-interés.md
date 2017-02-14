@@ -6,4 +6,4 @@
 ## Persistencia:
 
 * [Ejemplo de instalación de una BD HSQLDB con Spring](https://docs.spring.io/docs/Spring-MVC-step-by-step/part5.html)
-*[HSQLDB con hibernate y Spring ] (http://bitbybitblog.com/persistence-with-hibernate-and-spring/)
+* [HSQLDB con hibernate y Spring ] (http://bitbybitblog.com/persistence-with-hibernate-and-spring/)
